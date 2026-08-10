@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>XShule - Verified Educational Communities</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Screen 1: Verify Email -->
+        <div id="screen-verify" class="screen active">
+            <div class="phone-frame">
+                <div class="status-bar"><span class="time">9:41</span><div class="status-icons"><span>📶</span><span>📡</span><span>🔋</span></div></div>
+                <div class="screen-content"><div class="logo-container"><div class="shield-logo">✓</div></div><h1>VERIFY YOUR INSTITUTIONAL EMAIL</h1><p class="subtitle">University Email (@edu / .ac)</p><button class="btn btn-primary" onclick="navigateTo('screen-signin')">GET STARTED</button><button class="btn btn-secondary">Request Institution Access</button></div>
+            </div>
+        </div>
+
+        <!-- Screen 2: Sign In -->
+        <div id="screen-signin" class="screen">
+            <div class="phone-frame"><div class="status-bar"><span class="time">9:41</span><div class="status-icons"><span>📶</span><span>📡</span><span>🔋</span></div></div><div class="screen-content"><div class="logo-container"><div class="shield-logo-small"></div></div><h1>XSHULE</h1><p class="subtitle">Connecting Verified Educational Communities</p><button class="btn btn-primary" onclick="navigateTo('screen-staff-login')">Verified Staff Sign-In</button><button class="btn btn-secondary">Request Institution Access</button></div></div>
+        </div>
+
+        <!-- Screen 3: Updates Feed -->
+        <div id="screen-updates" class="screen">
+            <div class="phone-frame"><div class="status-bar"><span class="time">9:41</span><div class="status-icons"><span>📶</span><span>📡</span><span>🔋</span></div></div><div class="screen-content"><div class="header-tabs"><button class="tab active">Updates</button><button class="tab">Campus Life</button></div><div class="updates-feed"><div class="update-card"><div class="update-header"><span class="institution-badge">🏫 Strathmore University ✓</span></div><div class="update-image"></div><p class="update-text">Celebrating excellence at the 2024 Innovation Week! 🚀</p></div><div class="update-card"><div class="update-header"><span class="institution-badge">🏫 Hillcrest School ✓</span></div><div class="update-image" style="background: linear-gradient(135deg, #f093fb, #f5576c);"></div><p class="update-text">Science Fair finalists preparing projects! 🔬</p></div></div></div><div class="bottom-nav"><button class="nav-item active" onclick="navigateTo('screen-updates')">🏠</button><button class="nav-item" onclick="navigateTo('screen-discover')">🔍</button><button class="nav-item" onclick="navigateTo('screen-messages')">💬</button><button class="nav-item" onclick="navigateTo('screen-dashboard')">👤</button></div></div>
+        </div>
+
+        <!-- Screen 4: Create Post -->
+        <div id="screen-create-post" class="screen">
+            <div class="phone-frame"><div class="status-bar"><span class="time">9:41</span><div class="status-icons"><span>📶</span><span>📡</span><span>🔋</span></div></div><div class="screen-content"><div class="header-with-close"><button onclick="navigateTo('screen-updates')">✕</button><h2>Create Official Post</h2></div><div class="institution-selector"><span>🏫 Post as Strathmore University</span></div><div class="post-form"><input type="text" placeholder="Add Title (required)" class="form-input"><input type="text" placeholder="Add Category/Tags" class="form-input"><textarea placeholder="Share an official update..." class="form-textarea"></textarea><div class="form-toggle"><label>Comments: Enabled</label><input type="checkbox" checked></div><button class="btn btn-primary" style="width: 100%;">Publish to XShule</button></div></div></div>
+        </div>
+
+        <!-- Screen 5: Discover Institutions -->
+        <div id="screen-discover" class="screen">
+            <div class="phone-frame"><div class="status-bar"><span class="time">9:41</span><div class="status-icons"><span>📶</span><span>📡</span><span>🔋</span></div></div><div class="screen-content"><h2>DISCOVER INSTITUTIONS</h2><input type="text" placeholder="Search..." class="form-input"><div class="institutions-list"><div class="institution-item"><div class="institution-avatar">🏫</div><div class="institution-info"><h3>Greenwood International</h3><span class="verified">✓ Verified</span></div></div><div class="institution-item"><div class="institution-avatar">🏫</div><div class="institution-info"><h3>Kyambogo University</h3><span class="verified">✓ Verified</span></div></div><div class="institution-item"><div class="institution-avatar">🏫</div><div class="institution-info"><h3>Makerere University</h3><span class="verified">✓ Verified</span></div></div></div></div><div class="bottom-nav"><button class="nav-item" onclick="navigateTo('screen-updates')">🏠</button><button class="nav-item active" onclick="navigateTo('screen-discover')">🔍</button><button class="nav-item" onclick="navigateTo('screen-messages')">💬</button><button class="nav-item" onclick="navigateTo('screen-dashboard')">👤</button></div></div>
+        </div>
+
+        <!-- Screen 6: Performance Dashboard -->
+        <div id="screen-dashboard" class="screen">
+            <div class="phone-frame"><div class="status-bar"><span class="time">9:41</span><div class="status-icons"><span>📶</span><span>📡</span><span>🔋</span></div></div><div class="screen-content dark-bg"><h2>PERFORMANCE DASHBOARD</h2><h3 style="font-size: 12px; margin-top: 0;">(Strathmore University)</h3><div class="dashboard-card"><h3>Post Reach</h3><p class="big-number">1,238</p><div class="chart-placeholder"></div></div><div class="dashboard-card"><h3>Verified Interaction</h3><p class="big-number">236</p><div class="chart-placeholder"></div></div><div class="dashboard-row"><div class="dashboard-card small"><h3>Recent Posts</h3><p class="big-number">18</p></div><div class="dashboard-card small"><h3>Connections</h3><p class="big-number">79</p></div></div></div><div class="bottom-nav"><button class="nav-item" onclick="navigateTo('screen-updates')">🏠</button><button class="nav-item" onclick="navigateTo('screen-discover')">🔍</button><button class="nav-item" onclick="navigateTo('screen-messages')">💬</button><button class="nav-item active" onclick="navigateTo('screen-dashboard')">👤</button></div></div>
+        </div>
+
+        <!-- Screen 7: Staff Profile -->
+        <div id="screen-staff-profile" class="screen">
+            <div class="phone-frame dark"><div class="status-bar"><span class="time">9:41</span><div class="status-icons"><span>📶</span><span>📡</span><span>🔋</span></div></div><div class="screen-content dark-bg"><div class="header-with-back"><button onclick="navigateTo('screen-dashboard')">‹</button><h2>STAFF PROFILE</h2></div><div style="text-align: center;"><div style="font-size: 60px; margin: 20px;">👨‍💼</div><h3>Joan Name</h3><p>Admin</p><p class="small-text">School: Strathmore University</p></div><div class="profile-tabs"><button class="tab active">Your Posts</button><button class="tab">Managed Alerts</button></div></div></div>
+        </div>
+
+        <!-- Screen 8: Institution Profile -->
+        <div id="screen-institution-profile" class="screen">
+            <div class="phone-frame"><div class="status-bar"><span class="time">9:41</span><div class="status-icons"><span>📶</span><span>📡</span><span>🔋</span></div></div><div class="screen-content"><div class="institution-header"><div class="institution-banner"></div><div class="institution-avatar-profile">🏫</div><h2>Strathmore University</h2><span class="verified">✓ Verified</span></div><div class="institution-tabs"><button class="tab active">News Feed</button><button class="tab">About Us</button><button class="tab">Events</button></div></div></div>
+        </div>
+
+        <!-- Screen 9: Direct Messages -->
+        <div id="screen-messages" class="screen">
+            <div class="phone-frame"><div class="status-bar"><span class="time">9:41</span><div class="status-icons"><span>📶</span><span>📡</span><span>🔋</span></div></div><div class="screen-content"><h2>DIRECT MESSAGES</h2><div class="messages-list"><div class="message-item"><div class="message-avatar">🏫</div><div class="message-info"><h3>Makerere Admissions</h3><span class="verified">Verified</span></div><span class="message-time">Now</span></div><div class="message-item"><div class="message-avatar">🏫</div><div class="message-info"><h3>Greenwood Admin</h3><span class="verified">Verified</span></div><span class="message-time">1:37 am</span></div><div class="message-item"><div class="message-avatar">🏫</div><div class="message-info"><h3>Kyambogo Staff</h3><span class="verified">Verified</span></div><span class="message-time">1:35 am</span></div></div></div><div class="bottom-nav"><button class="nav-item" onclick="navigateTo('screen-updates')">🏠</button><button class="nav-item" onclick="navigateTo('screen-discover')">🔍</button><button class="nav-item active" onclick="navigateTo('screen-messages')">💬</button><button class="nav-item" onclick="navigateTo('screen-dashboard')">👤</button></div></div>
+        </div>
+
+        <!-- Screen 10: Settings -->
+        <div id="screen-settings" class="screen">
+            <div class="phone-frame"><div class="status-bar"><span class="time">9:41</span><div class="status-icons"><span>📶</span><span>📡</span><span>🔋</span></div></div><div class="screen-content"><div class="header-with-back"><button onclick="navigateTo('screen-staff-profile')">‹</button><h2>SETTINGS</h2></div><div class="settings-menu"><div class="settings-item" onclick="alert('Account Settings')"><span class="settings-icon">👤</span><span>Account</span></div><div class="settings-item"><span class="settings-icon">🔔</span><span>Notification Preferences</span></div><div class="settings-subitem"><span>Post Alerts</span><input type="checkbox" checked></div><div class="settings-subitem"><span>Events</span><input type="checkbox" checked></div><div class="settings-item"><span class="settings-icon">🔒</span><span>Security</span></div><div class="settings-item"><span class="settings-icon">🌐</span><span>Language</span></div><div class="settings-item"><span class="settings-icon">📋</span><span>Privacy Policy</span></div></div></div></div>
+        </div>
+
+        <!-- Screen 11: Advanced Search -->
+        <div id="screen-advanced-search" class="screen">
+            <div class="phone-frame"><div class="status-bar"><span class="time">9:41</span><div class="status-icons"><span>📶</span><span>📡</span><span>🔋</span></div></div><div class="screen-content"><div class="header-with-back"><button onclick="navigateTo('screen-discover')">‹</button><h2>ADVANCED SEARCH</h2></div><div class="search-form"><div class="form-group"><label>Date Range</label><div class="date-inputs"><input type="date" value="2024-05-22"><span>-</span><input type="date"></div></div><div class="form-group"><label>Institution</label><select><option>Institution</option><option>Strathmore University</option><option>Greenwood</option></select></div><div class="form-group"><label>Category</label><select><option>Category</option><option>Events</option><option>Admissions</option></select></div><div class="form-group"><label>Keywords</label><input type="text" placeholder="Keywords" class="form-input"></div></div></div></div>
+        </div>
+
+        <!-- Screen 12: Staff Log In -->
+        <div id="screen-staff-login" class="screen">
+            <div class="phone-frame dark"><div class="status-bar"><span class="time">9:41</span><div class="status-icons"><span>📶</span><span>📡</span><span>🔋</span></div></div><div class="screen-content dark-bg"><div class="logo-container"><div class="shield-logo-white"></div></div><h2>OFFICIAL STAFF LOG-IN</h2><form class="login-form" onsubmit="handleLogin(event)"><input type="email" placeholder="Email" required><input type="password" placeholder="Password" required><button type="submit" class="btn btn-primary" style="width: 100%;">LOG IN</button></form><a href="#" class="forgot-password">Forgot Password?</a><a href="#" class="register-link">Register New Institution</a></div></div>
+        </div>
+    </div>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
